@@ -8,7 +8,7 @@ Built with Python, the application uses a modular architecture that separates ma
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-unittest-brightgreen)](tests/)
+[![Tests](https://img.shields.io/badge/Tests-unittest-brightgreen)](.github/workflows/tests.yml)
 [![Database](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 [![Platform](https://img.shields.io/badge/Platform-Cross--Platform-orange)](#requirements)
 
@@ -18,8 +18,8 @@ Built with Python, the application uses a modular architecture that separates ma
 
 ### Mathematical Capabilities
 
-- **Linear equations:** Solve equations in the form \(ax+b=0\).
-- **Quadratic equations:** Solve equations in the form \(ax^2+bx+c=0\).
+- **Linear equations:** Solve equations in the form `ax + b = 0`.
+- **Quadratic equations:** Solve equations in the form `ax² + bx + c = 0`.
 - **Root classification:** Identify real, repeated, complex, and nonexistent roots.
 - **Special cases:** Detect equations with no solution or infinitely many solutions.
 - **Mathematical validation:** Handle invalid coefficients and unsupported inputs.
@@ -85,6 +85,8 @@ Launch the optional Streamlit interface in your browser.
 streamlit run solve_st.py
 ```
 
+> **Screenshots:** Add screenshots of the CLI, Tkinter, and Streamlit interfaces here when available.
+
 ---
 
 ## 🛠️ Requirements
@@ -106,25 +108,22 @@ Before installing Equation Solver, ensure that you have the following:
 
 ### 1. Clone the Repository
 
+Replace `YOUR_USERNAME` with your GitHub username.
+
 ```bash
 git clone https://github.com/YOUR_USERNAME/equation-solver.git
-```
-
-Navigate into the project directory:
-
-```bash
 cd equation-solver
 ```
 
 ### 2. Create a Virtual Environment
 
-Creating a virtual environment is recommended when using the optional web interface.
+Creating a virtual environment is recommended, particularly when using the optional web interface.
 
 **Windows:**
 
-```bash
+```powershell
 python -m venv .venv
-.venv\Scripts\activate
+.venv\Scripts\Activate.ps1
 ```
 
 **macOS/Linux:**
@@ -136,9 +135,7 @@ source .venv/bin/activate
 
 ### 3. Install Dependencies
 
-For the core application, no additional dependencies are required.
-
-For the Streamlit interface:
+The core CLI and Tkinter application use the Python standard library. Install the optional Streamlit dependencies with:
 
 ```bash
 pip install -r requirements-streamlit.txt
@@ -152,7 +149,7 @@ pip install -r requirements-streamlit.txt
 
 The CLI supports solving equations and managing calculation history.
 
-**Solve a linear equation**
+**Solve a linear equation:**
 
 ```bash
 python solve_cli.py linear 2 -8
@@ -161,10 +158,10 @@ python solve_cli.py linear 2 -8
 This represents:
 
 \[
-2x-8=0
+2x - 8 = 0
 \]
 
-**Solve a quadratic equation**
+**Solve a quadratic equation:**
 
 ```bash
 python solve_cli.py quadratic 1 -3 2
@@ -173,22 +170,22 @@ python solve_cli.py quadratic 1 -3 2
 This represents:
 
 \[
-x^2-3x+2=0
+x^2 - 3x + 2 = 0
 \]
 
-**View calculation history**
+**View calculation history:**
 
 ```bash
 python solve_cli.py history
 ```
 
-**Display the latest 10 calculations**
+**Display the latest 10 calculations:**
 
 ```bash
 python solve_cli.py history --limit 10
 ```
 
-**Clear calculation history**
+**Clear calculation history:**
 
 ```bash
 python solve_cli.py history --clear
@@ -246,18 +243,20 @@ export EQUATION_DB_PATH="/home/user/EquationData/history.db"
 
 ### Timezone Configuration
 
-Calculation timestamps can be displayed using a preferred IANA timezone.
+If supported by your installation, calculation timestamps can be displayed using a preferred IANA timezone through the `EQUATION_TIMEZONE` environment variable.
 
-For example:
+For example, to use India Standard Time:
 
-```bash
-EQUATION_TIMEZONE=Asia/Kolkata
-```
-
-On Windows PowerShell:
+**Windows PowerShell:**
 
 ```powershell
 $env:EQUATION_TIMEZONE = "Asia/Kolkata"
+```
+
+**macOS/Linux:**
+
+```bash
+export EQUATION_TIMEZONE="Asia/Kolkata"
 ```
 
 If the variable is omitted or set to `local`, the system's local timezone is used.
@@ -267,7 +266,7 @@ If the variable is omitted or set to `local`, the system's local timezone is use
 - Calculation history is stored locally.
 - No external database service is required.
 - The application does not need a cloud account.
-- Database files are excluded from Git tracking.
+- Database files should be excluded from Git tracking.
 
 Your calculation history remains on your device unless you explicitly share the database.
 
@@ -287,7 +286,7 @@ The tests cover the mathematical calculation engine and database functionality.
 
 ### Continuous Integration
 
-The repository includes a GitHub Actions workflow:
+The repository includes a GitHub Actions workflow at:
 
 ```text
 .github/workflows/tests.yml
@@ -319,10 +318,8 @@ equation-solver/
 ├── .gitignore
 ├── LICENSE
 ├── README.md
-│
 ├── requirements.txt
 ├── requirements-streamlit.txt
-│
 ├── solve_cli.py
 ├── solve_st.py
 └── solve_tk.py
@@ -346,23 +343,23 @@ equation-solver/
 The application follows a modular architecture in which all interfaces communicate with the same mathematical engine.
 
 ```text
-             USER
-               |
-       +-------+-------+
-       |       |       |
-      CLI   Tkinter  Streamlit
-       |       |       |
-       +-------+-------+
-               |
-        Application Service
-               |
-        Mathematical Core
-               |
-        Equation Solutions
-               |
-        Storage Service
-               |
-          SQLite Database
+                 USER
+                   |
+          +--------+--------+
+          |        |        |
+         CLI    Tkinter  Streamlit
+          |        |        |
+          +--------+--------+
+                   |
+          Application Service
+                   |
+           Mathematical Core
+                   |
+           Equation Solutions
+                   |
+             Storage Service
+                   |
+             SQLite Database
 ```
 
 This architecture helps maintain consistent mathematical results regardless of the interface being used.
@@ -455,18 +452,21 @@ Your support helps fund:
 
 ### Support through Buy Me a Coffee
 
-\<a href="[https://buymeacoffee.com/YOUR_USERNAME](https://buymeacoffee.com/ashw449)">
-&#x20; \<img src="[https://img.shields.io/badge/Buy_Me_a_Coffee-Support_Development-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black](https://img.shields.io/badge/Buy_Me_a_Coffee-Support_Development-FFDD00?style=for-the-badge\&logo=buy-me-a-coffee\&logoColor=black)" alt="Buy Me a Coffee">
-\</a>
+<a href="https://buymeacoffee.com/ashw449">
+  <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support_Development-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee">
+</a>
 
 ### Become a Patreon Supporter
 
-\<a href="[https://www.patreon.com/YOUR_USERNAME](https://www.patreon.com/AshwinRaghu)">   \<img src="[https://img.shields.io/badge/Patreon-Become_a_Supporter-FF424D?style=for-the-badge&logo=patreon&logoColor=white](https://img.shields.io/badge/Patreon-Become_a_Supporter-FF424D?style=for-the-badge\&logo=patreon\&logoColor=white)" alt="Patreon"> \</a>
+<a href="https://www.patreon.com/AshwinRaghu">
+  <img src="https://img.shields.io/badge/Patreon-Become_a_Supporter-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Become a Patreon Supporter">
+</a>
 
 Whether it's a one-time contribution or ongoing support, every contribution is appreciated.
 
 **Thank you for supporting independent development and open-source software!**
 
+---
 
 **Made with Python. Built for simplicity. Open-source for everyone.**
 
