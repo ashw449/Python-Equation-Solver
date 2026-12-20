@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+.venv/
+venv/
+.env
+
+# Local application data
+history.db
+*.db
+.equation_solver/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
