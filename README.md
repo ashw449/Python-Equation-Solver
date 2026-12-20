@@ -441,7 +441,32 @@ If you find Equation Solver useful:
 
 Your support helps keep this project free, accessible, and open-source.
 
----
+## ☕ Support the Developer
+
+If you enjoy using Equation Solver and would like to support its continued development, consider making a contribution.
+
+Your support helps fund:
+
+- Development of new mathematical features.
+- Bug fixes and performance improvements.
+- Development of future Python projects.
+- Maintenance of free and open-source software.
+- Research and development of advanced features.
+
+### Support through Buy Me a Coffee
+
+\<a href="[https://buymeacoffee.com/YOUR_USERNAME](https://buymeacoffee.com/ashw449)">
+&#x20; \<img src="[https://img.shields.io/badge/Buy_Me_a_Coffee-Support_Development-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black](https://img.shields.io/badge/Buy_Me_a_Coffee-Support_Development-FFDD00?style=for-the-badge\&logo=buy-me-a-coffee\&logoColor=black)" alt="Buy Me a Coffee">
+\</a>
+
+### Become a Patreon Supporter
+
+\<a href="[https://www.patreon.com/YOUR_USERNAME](https://www.patreon.com/AshwinRaghu)">   \<img src="[https://img.shields.io/badge/Patreon-Become_a_Supporter-FF424D?style=for-the-badge&logo=patreon&logoColor=white](https://img.shields.io/badge/Patreon-Become_a_Supporter-FF424D?style=for-the-badge\&logo=patreon\&logoColor=white)" alt="Patreon"> \</a>
+
+Whether it's a one-time contribution or ongoing support, every contribution is appreciated.
+
+**Thank you for supporting independent development and open-source software!**
+
 
 **Made with Python. Built for simplicity. Open-source for everyone.**
 
