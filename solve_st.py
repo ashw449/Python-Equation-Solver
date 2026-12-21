@@ -18,7 +18,10 @@ if submitted:
     equation, result = (record_linear_solution(a, b) if mode == "Linear"
                         else record_quadratic_solution(a, b, c))
     st.markdown(f"**Equation:** `{equation}`")
-    st.success(result) if result.startswith(("x =", "Two ", "One ", "Degenerate")) else st.info(result)
+    if result.startswith(("x =", "Two ", "One ", "Degenerate")):
+        st.success(result)
+    else:
+        st.info(result)
 st.divider()
 left, right = st.columns([4, 1])
 left.subheader("Calculation history")
